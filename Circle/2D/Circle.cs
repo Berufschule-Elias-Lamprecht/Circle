@@ -2,8 +2,10 @@ namespace Circle;
 
 public class Circle : Base2DObjects
 {
-    public double Radius 
-    { 
+    private double _radius;
+
+    public double Radius
+    {
         get => _radius;
         set
         {
@@ -12,6 +14,6 @@ public class Circle : Base2DObjects
             _radius = value;
         }
     }
-    private double _radius;
-    public double Diameter { get => 2 * Radius; }
+
+    public double Diameter => 2 * Radius;
 }

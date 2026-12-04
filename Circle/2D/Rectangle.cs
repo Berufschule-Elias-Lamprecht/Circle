@@ -2,6 +2,9 @@ namespace Circle;
 
 public class Rectangle : Base2DObjects
 {
+    private double _length;
+    private double _width;
+
     public double Length
     {
         get => _length;
@@ -12,7 +15,6 @@ public class Rectangle : Base2DObjects
             _length = value;
         }
     }
-    private double _length;
 
     public double Width
     {
@@ -24,13 +26,12 @@ public class Rectangle : Base2DObjects
             _width = value;
         }
     }
-    private double _width;
-    
+
     private void UpdateArea()
     {
         Area = Length * Width;
     }
-    
+
     private void UpdateCircumference()
     {
         Circumference = 2 * (Length + Width);
